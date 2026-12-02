@@ -1,6 +1,5 @@
-// Public Supabase project details only. NEVER put a secret or service-role key here.
-// Run supabase.sql in your project's SQL Editor before filling these in.
+// Public Supabase project details only. Never add a secret or service-role key.
 window.PIE_CONFIG = {
-  supabaseUrl: '',
-  supabasePublishableKey: ''
+  supabaseUrl: 'https://zdngtwztikjkifybsnky.supabase.co',
+  supabasePublishableKey: 'sb_publishable_pMGxEeDdRKG72BhViwoePQ_s8tNjC3g'
 };
